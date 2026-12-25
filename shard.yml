@@ -1,0 +1,10 @@
+name: ara4180
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Young Pets Planner — Local planner for young pets with routine, tasks, deadlines and on-device reminders (ARA 4180, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4180:
+    main: src/main.cr
